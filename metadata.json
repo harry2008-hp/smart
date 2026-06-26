@@ -1,0 +1,6 @@
+{
+  "name": "Smart Campus",
+  "description": "An elegant, comprehensive mobile application for college students to seamlessly manage attendance, schedules, assignments, campus events, and get instant guidance via a grounded Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
